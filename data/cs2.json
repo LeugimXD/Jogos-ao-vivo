@@ -4,30 +4,6 @@
  "team": "FURIA",
  "matches": [
   {
-   "id": "84fe53222e",
-   "ts": 1792004400,
-   "state": "post",
-   "teams": [
-    {
-     "name": "FURIA",
-     "full": "FURIA",
-     "logo": "data/logos/dafa9f6edf0df99a.png",
-     "score": 2
-    },
-    {
-     "name": "BB",
-     "full": "BetBoom Team",
-     "logo": "data/logos/de68816641006caa.png",
-     "score": 0
-    }
-   ],
-   "bestof": 3,
-   "tournament": "Thunderpick World Champ. '26 - Group B",
-   "tournament_icon": "data/logos/0b2b745ca724f7d1.png",
-   "streams": [],
-   "links": []
-  },
-  {
    "id": "9530beec93",
    "ts": 1792090200,
    "state": "post",
@@ -537,5 +513,5 @@
    ]
   }
  ],
- "updated": "2026-11-15T14:59:13+00:00"
+ "updated": "2026-12-14T02:01:32+00:00"
 }
