@@ -4,30 +4,6 @@
  "team": "FURIA",
  "matches": [
   {
-   "id": "9530beec93",
-   "ts": 1792090200,
-   "state": "post",
-   "teams": [
-    {
-     "name": "Legacy",
-     "full": "Legacy",
-     "logo": "data/logos/9628299281fe149a.png",
-     "score": 1
-    },
-    {
-     "name": "FURIA",
-     "full": "FURIA",
-     "logo": "data/logos/dafa9f6edf0df99a.png",
-     "score": 2
-    }
-   ],
-   "bestof": 3,
-   "tournament": "Thunderpick World Champ. '26 - Group B",
-   "tournament_icon": "data/logos/0b2b745ca724f7d1.png",
-   "streams": [],
-   "links": []
-  },
-  {
    "id": "bf48171411",
    "ts": 1792245600,
    "state": "post",
@@ -513,5 +489,5 @@
    ]
   }
  ],
- "updated": "2026-12-14T02:01:32+00:00"
+ "updated": "2026-12-15T13:20:18+00:00"
 }
