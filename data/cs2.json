@@ -4,30 +4,6 @@
  "team": "FURIA",
  "matches": [
   {
-   "id": "bf48171411",
-   "ts": 1792245600,
-   "state": "post",
-   "teams": [
-    {
-     "name": "Aurora",
-     "full": "Aurora Gaming",
-     "logo": "data/logos/192e499e1d949c37.png",
-     "score": 0
-    },
-    {
-     "name": "FURIA",
-     "full": "FURIA",
-     "logo": "data/logos/dafa9f6edf0df99a.png",
-     "score": 2
-    }
-   ],
-   "bestof": 3,
-   "tournament": "Thunderpick World Champ. '26 - Playoffs",
-   "tournament_icon": "data/logos/0b2b745ca724f7d1.png",
-   "streams": [],
-   "links": []
-  },
-  {
    "id": "ed1eed65df",
    "ts": 1792338900,
    "state": "post",
@@ -489,5 +465,5 @@
    ]
   }
  ],
- "updated": "2026-12-15T13:20:18+00:00"
+ "updated": "2026-12-16T17:37:39+00:00"
 }
