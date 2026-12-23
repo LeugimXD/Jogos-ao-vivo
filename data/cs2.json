@@ -4,33 +4,6 @@
  "team": "FURIA",
  "matches": [
   {
-   "id": "2801fb7639",
-   "ts": 1792858200,
-   "state": "post",
-   "teams": [
-    {
-     "name": "FURIA",
-     "full": "FURIA",
-     "logo": "data/logos/dafa9f6edf0df99a.png",
-     "score": 2
-    },
-    {
-     "name": "DENDELE",
-     "full": "DENDELE CS",
-     "logo": "data/logos/0295cd1ddd916349.png",
-     "score": 0
-    }
-   ],
-   "bestof": 3,
-   "tournament": "PGL Masters Bucharest 2026 - Round 1",
-   "tournament_icon": "data/logos/2d3442d1fd01daec.png",
-   "streams": [],
-   "links": [
-    "https://youtu.be/733vAELdEVc?t=32",
-    "https://youtu.be/733vAELdEVc?t=2489"
-   ]
-  },
-  {
    "id": "afd3a299c7",
    "ts": 1792943100,
    "state": "post",
@@ -441,5 +414,5 @@
    ]
   }
  ],
- "updated": "2026-12-17T16:48:29+00:00"
+ "updated": "2026-12-23T20:52:53+00:00"
 }
