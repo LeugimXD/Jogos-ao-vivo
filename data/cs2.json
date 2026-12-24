@@ -4,33 +4,6 @@
  "team": "FURIA",
  "matches": [
   {
-   "id": "afd3a299c7",
-   "ts": 1792943100,
-   "state": "post",
-   "teams": [
-    {
-     "name": "FURIA",
-     "full": "FURIA",
-     "logo": "data/logos/dafa9f6edf0df99a.png",
-     "score": 0
-    },
-    {
-     "name": "NAVI",
-     "full": "Natus Vincere",
-     "logo": "data/logos/6c65d28aa6bacf0f.png",
-     "score": 2
-    }
-   ],
-   "bestof": 3,
-   "tournament": "PGL Masters Bucharest 2026 - Round 2",
-   "tournament_icon": "data/logos/2d3442d1fd01daec.png",
-   "streams": [],
-   "links": [
-    "https://youtu.be/O_w8uZZIJRo?t=38",
-    "https://youtu.be/O_w8uZZIJRo?t=2897"
-   ]
-  },
-  {
    "id": "6f6d468f2d",
    "ts": 1793022000,
    "state": "post",
@@ -414,5 +387,5 @@
    ]
   }
  ],
- "updated": "2026-12-23T20:52:53+00:00"
+ "updated": "2026-12-24T20:32:50+00:00"
 }
