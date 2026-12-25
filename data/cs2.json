@@ -4,34 +4,6 @@
  "team": "FURIA",
  "matches": [
   {
-   "id": "6f6d468f2d",
-   "ts": 1793022000,
-   "state": "post",
-   "teams": [
-    {
-     "name": "Spirit",
-     "full": "Team Spirit",
-     "logo": "data/logos/8c4274b6e3dc87de.png",
-     "score": 2
-    },
-    {
-     "name": "FURIA",
-     "full": "FURIA",
-     "logo": "data/logos/ab12d6d1226ffba8.png",
-     "score": 1
-    }
-   ],
-   "bestof": 3,
-   "tournament": "PGL Masters Bucharest 2026 - Round 3",
-   "tournament_icon": "data/logos/2d3442d1fd01daec.png",
-   "streams": [],
-   "links": [
-    "https://youtu.be/YwF-Dqki9Xw?t=29",
-    "https://youtu.be/YwF-Dqki9Xw?t=3154",
-    "https://youtu.be/YwF-Dqki9Xw?t=5607"
-   ]
-  },
-  {
    "id": "c141d2838c",
    "ts": 1793117700,
    "state": "post",
@@ -387,5 +359,5 @@
    ]
   }
  ],
- "updated": "2026-12-24T20:32:50+00:00"
+ "updated": "2026-12-25T14:41:48+00:00"
 }
