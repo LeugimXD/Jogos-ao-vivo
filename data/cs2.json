@@ -4,33 +4,6 @@
  "team": "FURIA",
  "matches": [
   {
-   "id": "3c2d241d4e",
-   "ts": 1793194800,
-   "state": "post",
-   "teams": [
-    {
-     "name": "Liquid",
-     "full": "Team Liquid",
-     "logo": "data/logos/d1dceef82d570a3b.png",
-     "score": 0
-    },
-    {
-     "name": "FURIA",
-     "full": "FURIA",
-     "logo": "data/logos/6cf5f613b5923189.png",
-     "score": 2
-    }
-   ],
-   "bestof": 3,
-   "tournament": "PGL Masters Bucharest 2026 - Round 5",
-   "tournament_icon": "data/logos/2d3442d1fd01daec.png",
-   "streams": [],
-   "links": [
-    "https://youtu.be/N0KxTb_RCJc?t=41",
-    "https://youtu.be/N0KxTb_RCJc?t=3029"
-   ]
-  },
-  {
    "id": "fc44c8610b",
    "ts": 1793287200,
    "state": "post",
@@ -332,5 +305,5 @@
    ]
   }
  ],
- "updated": "2026-12-26T17:54:59+00:00"
+ "updated": "2026-12-27T14:19:28+00:00"
 }
