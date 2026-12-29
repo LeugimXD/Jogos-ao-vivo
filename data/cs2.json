@@ -4,34 +4,6 @@
  "team": "FURIA",
  "matches": [
   {
-   "id": "4143506e1e",
-   "ts": 1793372400,
-   "state": "post",
-   "teams": [
-    {
-     "name": "FURIA",
-     "full": "FURIA",
-     "logo": "data/logos/dafa9f6edf0df99a.png",
-     "score": 2
-    },
-    {
-     "name": "MOUZ",
-     "full": "MOUZ",
-     "logo": "data/logos/6ad278c67e07fd7e.png",
-     "score": 1
-    }
-   ],
-   "bestof": 3,
-   "tournament": "PGL Masters Bucharest 2026 - Playoffs",
-   "tournament_icon": "data/logos/2d3442d1fd01daec.png",
-   "streams": [],
-   "links": [
-    "https://youtu.be/SqCRvXv7EPw?t=38",
-    "https://youtu.be/SqCRvXv7EPw?t=2519",
-    "https://youtu.be/SqCRvXv7EPw?t=5180"
-   ]
-  },
-  {
    "id": "9ee6dd9677",
    "ts": 1793444400,
    "state": "post",
@@ -278,5 +250,5 @@
    ]
   }
  ],
- "updated": "2026-12-28T20:49:10+00:00"
+ "updated": "2026-12-29T18:57:12+00:00"
 }
