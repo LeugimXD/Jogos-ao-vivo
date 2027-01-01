@@ -4,34 +4,6 @@
  "team": "FURIA",
  "matches": [
   {
-   "id": "19a165e3c0",
-   "ts": 1793609400,
-   "state": "post",
-   "teams": [
-    {
-     "name": "FURIA",
-     "full": "FURIA",
-     "logo": "data/logos/dafa9f6edf0df99a.png",
-     "score": 2
-    },
-    {
-     "name": "FaZe",
-     "full": "FaZe Clan",
-     "logo": "data/logos/7e4e31fa8a786de0.png",
-     "score": 1
-    }
-   ],
-   "bestof": 3,
-   "tournament": "IEM Beijing 2026 - Group A",
-   "tournament_icon": null,
-   "streams": [],
-   "links": [
-    "https://youtu.be/JuP9R4l0r6A?t=28",
-    "https://youtu.be/JuP9R4l0r6A?t=2855",
-    "https://youtu.be/JuP9R4l0r6A?t=5325"
-   ]
-  },
-  {
    "id": "f7ab85514b",
    "ts": 1793700900,
    "state": "post",
@@ -226,5 +198,5 @@
    ]
   }
  ],
- "updated": "2026-12-30T14:44:08+00:00"
+ "updated": "2027-01-01T10:40:35+00:00"
 }
