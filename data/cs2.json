@@ -4,34 +4,6 @@
  "team": "FURIA",
  "matches": [
   {
-   "id": "f7ab85514b",
-   "ts": 1793700900,
-   "state": "post",
-   "teams": [
-    {
-     "name": "FURIA",
-     "full": "FURIA",
-     "logo": "data/logos/dafa9f6edf0df99a.png",
-     "score": 2
-    },
-    {
-     "name": "NAVI",
-     "full": "Natus Vincere",
-     "logo": "data/logos/6c65d28aa6bacf0f.png",
-     "score": 1
-    }
-   ],
-   "bestof": 3,
-   "tournament": "IEM Beijing 2026 - Group A",
-   "tournament_icon": null,
-   "streams": [],
-   "links": [
-    "https://youtu.be/4nDGR_8igIY?t=26",
-    "https://youtu.be/4nDGR_8igIY?t=3799",
-    "https://youtu.be/4nDGR_8igIY?t=7647"
-   ]
-  },
-  {
    "id": "fac94a3839",
    "ts": 1793784600,
    "state": "post",
@@ -198,5 +170,5 @@
    ]
   }
  ],
- "updated": "2027-01-01T10:40:35+00:00"
+ "updated": "2027-01-02T13:14:44+00:00"
 }
